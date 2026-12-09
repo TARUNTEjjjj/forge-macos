@@ -224,4 +224,4 @@ review are separate release checks. Record their actual results before publishin
 
 ## GitHub resource collection
 
-Explore the project-specific [resource catalog](resources/README.md): curated references, star-ranked discovery, dated source metadata, cached failure recovery and an optional read-only server API. The daily refresh workflow updates the public catalog. The native Library checks on launch and every 15 minutes while running, retains a validated copy for offline restarts, and keeps its bundled fallback. App-code updates require a new build.
+Explore the project-specific [resource catalog](resources/README.md): curated references, star-ranked discovery, dated source metadata, cached failure recovery and an optional read-only server API. The catalog snapshot is updated manually rather than by scheduled GitHub Actions. The native Library checks on launch and every 15 minutes while running, retains a validated copy for offline restarts, and keeps its bundled fallback. App-code updates require a new build.
